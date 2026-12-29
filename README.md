@@ -4,4 +4,4 @@ This version of my personal site lives at `/portfolio/`. The current site uses a
 
 From `Portfolio/`, run `pnpm install --frozen-lockfile` and `pnpm dev`. Run `pnpm build` for the production site. The project uses TypeScript, Vite, GSAP, Lenis and Motion.
 
-The hazard-grid project featured here began as a team project. [Project and team credits](https://github.com/KhushalVardhanNeeli/hazard-grid-pathfinding#credits). The font licenses are in [Portfolio/assets](Portfolio/assets).
+The hazard-grid project featured here began as a team project. [Project and team credits](https://github.com/KhushalVardhanNeeli/Hazard_Grid_Pathfinding#credits). The font licenses are in [Portfolio/assets](Portfolio/assets).

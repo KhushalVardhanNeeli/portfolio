@@ -45,45 +45,45 @@ export const projects:Project[]=[
 
    credit:'CS F407 team coursework.',
 
-   repo:github+'hazard-grid-pathfinding',thumbnail:route,alternate:board,
+   repo:github+'Hazard_Grid_Pathfinding',thumbnail:route,alternate:board,
 
    feature:{front:route,back:board,legend:'Initial terrain / recorded route',order:1,motif:'hazard'},
 
    caption:'Recorded trajectory on the project’s 10 × 10 board, with terrain colors adapted.',playable:true},
 
-  {id:'mapping',title:'Drone landing-zone mapping',year:2026,tags:['Vision','Robotics','Academics'],
+  {id:'mapping',title:'Drone Landing Zone Mapping',year:2026,tags:['Vision','Robotics','Academics'],
 
    sentence:'Maps terrain and relative depth to find a landing footprint near a target pixel.',
 
    credit:'CS F407 team coursework.',
 
-   repo:github+'drone-landing-zone-mapping',thumbnail:mapping,caption:'Schematic of the safe-terrain mask and rotated footprint search.',
+   repo:github+'Drone_Landing_Zone_Mapping',thumbnail:mapping,caption:'Schematic of the safe-terrain mask and rotated footprint search.',
    feature:{front:footprint,back:terrain,legend:'Terrain mask and target / footprint search schematic',order:3,motif:'mapping'}},
 
-  {id:'evaluator',title:'Drone landing-zone evaluator',year:2026,tags:['Vision','Robotics','Academics'],
+  {id:'evaluator',title:'Drone Landing Zone Evaluator',year:2026,tags:['Vision','Robotics','Academics'],
 
    sentence:'Ranks candidate footprints in an aerial image using distance, roughness and mission-specific terrain penalties.',
 
    credit:'CS F407 Artificial Intelligence, Assignment II.',
 
-   repo:github+'drone-landing-zone-evaluator',thumbnail:analysis,alternate:evaluator,
+   repo:github+'Drone_Landing_Zone_Evaluator',thumbnail:analysis,alternate:evaluator,
    feature:{front:site,back:mask,legend:'Terrain labels / proposed landing site',order:2,motif:'evaluator'},caption:'The evaluator’s published terrain, depth and landing-footprint analysis.'},
 
-  {id:'funds',title:'Mutual fund analytics',year:2026,tags:['Finance','Simulation'],
+  {id:'funds',title:'Mutual Fund Analytics',year:2026,tags:['Finance','Simulation'],
 
    sentence:'Compares fund holdings, returns and risk in a dashboard built from a shared database.',
 
    credit:'Bluestock analytics capstone.',
 
-   repo:github+'mutual-fund-analytics',thumbnail:funds,alternate:nav,caption:'Efficient frontier chart from the capstone’s portfolio analysis.'},
+   repo:github+'Mutual_Fund_Analytics',thumbnail:funds,alternate:nav,caption:'Efficient frontier chart from the capstone’s portfolio analysis.'},
 
-  {id:'nifty',title:'Nifty 100 analytics',year:2026,tags:['Finance'],
+  {id:'nifty',title:'Nifty 100 Analytics',year:2026,tags:['Finance'],
 
    sentence:'Compares company statements and sector peers through a dashboard and Python API.',
 
    credit:'Financial analytics toolkit.',
 
-   repo:github+'nifty100-analytics',thumbnail:nifty,caption:'ABB total assets, charted from the repository’s balance-sheet workbook, December 2012 to March 2024.'}
+   repo:github+'Nifty_100_Analytics',thumbnail:nifty,caption:'ABB total assets, charted from the repository’s balance-sheet workbook, December 2012 to March 2024.'}
 
 ]
 
